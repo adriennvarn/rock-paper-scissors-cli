@@ -14,6 +14,9 @@
   "author": "",
   "license": "ISC",
   "type": "module",
+  "bin": {
+    "rockpaperscissors": "./bin/index.js"
+  },
   "bugs": {
     "url": "https://github.com/adriennvarn/rock-paper-scissors-cli/issues"
   },
